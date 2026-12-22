@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        style="@style/Lcd.Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¿QUÉ LE DAS DE COMER?" />
+
+    <com.txupivice.ui.TxupiView
+        android:id="@+id/sprite"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnFood"
+            style="@style/LcdButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:text="🍙\nComida\n+1 hambre · +1 g"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnSnack"
+            style="@style/LcdButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_weight="1"
+            android:text="🍬\nGolosina\n+1 ánimo · +2 g"
+            android:textSize="13sp" />
+    </LinearLayout>
+</LinearLayout>

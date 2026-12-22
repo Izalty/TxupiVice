@@ -1,0 +1,12 @@
+<resources>
+    <color name="bg">#14161F</color>
+    <color name="icon_bg">#FF7043</color>
+    <color name="lcd_bg">#E3EBD3</color>
+    <color name="lcd_ink">#26331C</color>
+    <color name="lcd_soft">#66765A</color>
+    <color name="lcd_pressed">#3326331C</color>
+    <color name="bezel">#2A2D36</color>
+    <color name="good">#3E8E41</color>
+    <color name="bad">#C62828</color>
+    <color name="gold">#FFC107</color>
+</resources>

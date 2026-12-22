@@ -1,0 +1,12 @@
+Pon aquí los sprites (renders 3D) de los Txupis.
+
+Nombre del archivo = id de la forma en txupis.json, por ejemplo:
+  txupiko_huevo.png
+  txupiko_bebe.png
+  txupiko_novato.png
+  txupiko_fuerte.png
+  ...
+
+Formatos: .png (recomendado, con fondo transparente), .webp o .jpg.
+Tamaño recomendado: 512x512 px, el personaje centrado y apoyado abajo.
+Si falta una imagen, la app dibuja un Txupi provisional.
